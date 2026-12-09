@@ -1,0 +1,4 @@
+books = list(map(int, input("Enter page counts: ").split()))
+for i in books:
+    if i > 300:
+        print(i, end=" ")
